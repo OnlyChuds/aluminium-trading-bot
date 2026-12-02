@@ -1,0 +1,323 @@
+Loaded: hourly=68904, daily=5742, news=45937, unmapped_news=2
+
+==========================================================================================
+SECTION 1: NEWS IMPULSE-RESPONSE CURVES (PRE-EVENT & POST-EVENT)
+==========================================================================================
+
+--- 1A. Bar-by-bar lag returns (lag = bar - tradable_from_bar, in bps; t-stat in parens) ---
+ANALYST_RESEARCH   negative | L-6:+0.2(+0.4) L-3:+0.4(+0.6) L-2:-0.7(-1.2) L-1:+0.4(+0.7) L+0:-1.0(-1.5) L+1:-1.0(-1.7) L+2:+0.1(+0.3) L+3:+0.4(+0.7) L+4:+1.0(+1.9) L+5:+0.0(+0.0) L+6:-0.2(-0.3) L+7:-0.5(-0.9) L+8:+0.3(+0.6) L+9:+0.8(+1.3) L+10:-0.1(-0.1) L+11:-0.2(-0.3) L+12:+1.1(+1.6)
+ANALYST_RESEARCH   positive | L-6:+0.4(+0.6) L-3:+0.6(+1.0) L-2:+0.0(+0.1) L-1:+0.3(+0.4) L+0:-0.0(-0.0) L+1:-0.4(-0.6) L+2:+0.8(+1.4) L+3:+1.3(+2.3) L+4:+0.3(+0.6) L+5:+0.2(+0.3) L+6:+0.2(+0.3) L+7:-0.2(-0.3) L+8:+0.1(+0.3) L+9:-0.1(-0.1) L+10:-0.6(-1.1) L+11:+0.3(+0.5) L+12:-0.5(-0.7)
+ENERGY_COSTS       negative | L-6:+0.2(+0.3) L-3:+0.2(+0.4) L-2:-0.0(-0.1) L-1:+1.0(+1.5) L+0:-1.2(-1.7) L+1:+0.3(+0.4) L+2:+1.3(+2.1) L+3:+2.0(+3.5) L+4:-0.3(-0.6) L+5:+0.3(+0.5) L+6:-0.5(-0.8) L+7:+0.3(+0.5) L+8:+0.3(+0.6) L+9:-1.1(-1.8) L+10:+0.9(+1.5) L+11:-0.3(-0.5) L+12:-1.7(-2.5)
+ENERGY_COSTS       positive | L-6:+0.3(+0.5) L-3:+0.2(+0.4) L-2:+0.2(+0.3) L-1:-0.2(-0.4) L+0:-0.4(-0.6) L+1:+0.4(+0.7) L+2:+0.5(+0.8) L+3:-1.1(-1.9) L+4:-0.5(-0.9) L+5:-0.6(-1.0) L+6:+0.7(+1.2) L+7:-0.4(-0.6) L+8:+0.9(+1.6) L+9:+0.1(+0.1) L+10:-0.8(-1.3) L+11:-0.3(-0.5) L+12:+0.8(+1.1)
+GEOPOLITICS        negative | L-6:+0.7(+1.2) L-3:+0.4(+0.8) L-2:-0.6(-1.0) L-1:+1.0(+1.5) L+0:-0.1(-0.1) L+1:+0.2(+0.4) L+2:+0.7(+1.2) L+3:+1.0(+1.6) L+4:+0.3(+0.6) L+5:-0.2(-0.4) L+6:+0.5(+0.9) L+7:+0.5(+0.7) L+8:-1.1(-1.8) L+9:-0.0(-0.1) L+10:+1.1(+1.9) L+11:-0.9(-1.4) L+12:+0.1(+0.2)
+GEOPOLITICS        positive | L-6:+0.1(+0.2) L-3:-0.3(-0.6) L-2:+0.9(+1.5) L-1:+0.1(+0.2) L+0:-1.0(-1.5) L+1:+0.7(+1.1) L+2:-0.5(-0.9) L+3:+0.5(+0.9) L+4:+0.1(+0.1) L+5:+0.2(+0.4) L+6:+0.1(+0.2) L+7:-0.1(-0.2) L+8:-0.7(-1.1) L+9:+0.7(+1.2) L+10:-0.4(-0.6) L+11:+0.7(+1.1) L+12:-0.2(-0.3)
+INVENTORIES        negative | L-6:+0.7(+1.1) L-3:+0.1(+0.2) L-2:-0.5(-0.8) L-1:+0.3(+0.4) L+0:-0.9(-1.3) L+1:+0.3(+0.5) L+2:+0.0(+0.0) L+3:+0.2(+0.3) L+4:+0.1(+0.1) L+5:+0.1(+0.2) L+6:+0.9(+1.4) L+7:-0.1(-0.1) L+8:+0.1(+0.1) L+9:+0.1(+0.2) L+10:-0.1(-0.2) L+11:-0.6(-1.0) L+12:-1.0(-1.6)
+INVENTORIES        positive | L-6:+1.6(+2.5) L-3:+0.5(+0.9) L-2:+1.0(+1.6) L-1:-0.5(-0.8) L+0:+0.5(+0.7) L+1:-1.2(-1.9) L+2:+0.6(+0.9) L+3:-0.5(-0.9) L+4:+1.3(+2.2) L+5:-0.4(-0.7) L+6:-0.4(-0.7) L+7:-0.0(-0.1) L+8:-0.3(-0.6) L+9:+0.8(+1.3) L+10:+0.2(+0.4) L+11:-0.4(-0.6) L+12:+0.4(+0.6)
+MACRO              negative | L-6:+0.2(+0.4) L-3:-0.3(-0.5) L-2:+0.6(+1.1) L-1:+1.4(+2.2) L+0:-0.6(-1.0) L+1:+1.0(+1.6) L+2:+0.2(+0.4) L+3:+0.7(+1.3) L+4:+0.4(+0.6) L+5:+0.2(+0.4) L+6:-0.1(-0.2) L+7:-0.1(-0.1) L+8:-0.7(-1.2) L+9:+0.8(+1.4) L+10:-0.1(-0.2) L+11:-0.4(-0.6) L+12:+0.5(+0.7)
+MACRO              positive | L-6:+0.3(+0.5) L-3:+0.1(+0.1) L-2:+0.5(+0.9) L-1:-0.1(-0.1) L+0:+1.1(+1.7) L+1:+1.4(+2.2) L+2:+0.0(+0.0) L+3:+0.1(+0.2) L+4:+1.4(+2.3) L+5:+0.5(+0.8) L+6:+0.9(+1.5) L+7:+0.8(+1.2) L+8:-0.1(-0.1) L+9:+1.0(+1.6) L+10:-0.1(-0.1) L+11:+0.1(+0.2) L+12:+0.6(+0.9)
+PHYSICAL_DEMAND    negative | L-6:-0.4(-0.7) L-3:+0.6(+1.1) L-2:-0.1(-0.2) L-1:+0.2(+0.3) L+0:+0.5(+0.8) L+1:-0.0(-0.0) L+2:+1.0(+1.7) L+3:+1.3(+2.5) L+4:+0.5(+0.9) L+5:+0.8(+1.6) L+6:-0.5(-0.9) L+7:+0.2(+0.3) L+8:-0.4(-0.8) L+9:+0.8(+1.4) L+10:-0.2(-0.4) L+11:-0.6(-1.0) L+12:+0.1(+0.2)
+PHYSICAL_DEMAND    positive | L-6:-0.1(-0.2) L-3:-0.0(-0.0) L-2:+0.9(+1.5) L-1:-0.8(-1.2) L+0:-0.2(-0.4) L+1:+1.0(+1.7) L+2:+1.3(+2.1) L+3:+0.7(+1.3) L+4:-0.1(-0.2) L+5:+0.7(+1.3) L+6:-0.2(-0.4) L+7:-0.1(-0.1) L+8:+0.4(+0.8) L+9:-0.1(-0.2) L+10:-0.2(-0.4) L+11:+0.2(+0.3) L+12:+1.3(+2.0)
+PRODUCTION         negative | L-6:+0.3(+0.7) L-3:+0.2(+0.6) L-2:+0.6(+1.7) L-1:+0.3(+0.6) L+0:-0.6(-1.4) L+1:+0.4(+1.0) L+2:+0.2(+0.6) L+3:+0.4(+1.1) L+4:-0.3(-0.9) L+5:-0.1(-0.2) L+6:+0.5(+1.2) L+7:-0.5(-1.2) L+8:-0.2(-0.5) L+9:-0.1(-0.2) L+10:+0.4(+1.1) L+11:+0.6(+1.6) L+12:-0.0(-0.0)
+PRODUCTION         positive | L-6:-0.3(-1.2) L-3:+0.3(+1.1) L-2:+0.1(+0.3) L-1:-0.3(-0.9) L+0:-0.1(-0.2) L+1:+0.1(+0.5) L+2:-0.0(-0.0) L+3:+0.4(+1.5) L+4:+0.3(+1.2) L+5:-0.0(-0.1) L+6:-0.1(-0.4) L+7:-0.3(-1.0) L+8:-0.2(-0.8) L+9:-0.4(-1.6) L+10:+0.0(+0.2) L+11:-0.1(-0.3) L+12:-0.6(-2.0)
+SUPPLY_DISRUPTION  negative | L-6:-1.0(-1.5) L-3:+0.8(+1.4) L-2:-0.6(-1.0) L-1:-0.1(-0.2) L+0:-0.1(-0.1) L+1:+1.0(+1.6) L+2:-0.1(-0.2) L+3:-0.1(-0.2) L+4:-0.7(-1.1) L+5:+0.2(+0.3) L+6:+0.0(+0.0) L+7:-0.5(-0.8) L+8:+0.1(+0.1) L+9:+0.6(+1.0) L+10:-1.4(-2.3) L+11:+0.1(+0.2) L+12:+0.2(+0.4)
+SUPPLY_DISRUPTION  positive | L-6:+1.0(+1.5) L-3:-0.0(-0.1) L-2:+0.9(+1.5) L-1:+0.2(+0.4) L+0:-0.5(-0.7) L+1:-0.1(-0.2) L+2:+0.6(+1.1) L+3:-0.6(-1.1) L+4:+0.0(+0.0) L+5:+1.1(+2.0) L+6:+1.2(+1.9) L+7:+0.6(+1.0) L+8:-1.1(-1.8) L+9:+0.0(+0.0) L+10:-0.2(-0.3) L+11:+0.5(+0.8) L+12:+0.1(+0.2)
+TRADE_POLICY       negative | L-6:+0.1(+0.2) L-3:-0.4(-0.7) L-2:-0.0(-0.0) L-1:+0.9(+1.3) L+0:+0.3(+0.4) L+1:-0.3(-0.5) L+2:+0.3(+0.5) L+3:-0.3(-0.5) L+4:+0.2(+0.3) L+5:+0.5(+0.9) L+6:+0.4(+0.7) L+7:+1.1(+1.8) L+8:+0.6(+1.0) L+9:+0.5(+0.8) L+10:+1.4(+2.3) L+11:-0.8(-1.2) L+12:-0.2(-0.3)
+TRADE_POLICY       positive | L-6:+0.4(+0.6) L-3:+0.5(+0.8) L-2:-0.0(-0.1) L-1:-0.2(-0.4) L+0:-0.9(-1.5) L+1:+0.2(+0.4) L+2:+1.1(+1.8) L+3:+0.1(+0.1) L+4:+1.0(+1.8) L+5:-1.3(-2.3) L+6:+0.8(+1.2) L+7:-0.5(-0.8) L+8:-1.0(-1.7) L+9:-0.4(-0.8) L+10:+0.6(+0.9) L+11:-1.1(-1.7) L+12:+0.0(+0.0)
+
+--- 1B. Cumulative forward returns up to 240 bars (20 days) with H1/H2 t-stats ---
+ANALYST_RESEARCH   negative n= 1955 | r1: -1.0( -1.5|H1:-0.1,H2:-2.0) r6: -0.4( -0.3|H1:-0.1,H2:-0.4) r12: -0.4( -0.2|H1:+0.6,H2:-0.9) r24: +4.4( +1.5|H1:+1.8,H2:+0.3) r60: +6.6( +1.4|H1:+0.7,H2:+1.2) r120:+19.9( +2.9|H1:+2.4,H2:+1.8) r240:+47.2( +4.9|H1:+5.3,H2:+1.5)
+   -> PEAK r240: mean=+47.16bps t=+4.89 H1=+5.29 H2=+1.51 Q=[2.81, 4.81, 0.66, 1.48] hit=0.551
+ANALYST_RESEARCH   positive n= 1908 | r1: -0.0( -0.0|H1:+0.1,H2:-0.2) r6: +2.2( +1.6|H1:+0.3,H2:+1.9) r12: +2.0( +1.0|H1:-0.8,H2:+2.2) r24: +1.3( +0.4|H1:-0.4,H2:+1.0) r60: +4.5( +0.9|H1:+1.1,H2:+0.2) r120: +8.2( +1.1|H1:+1.8,H2:-0.1) r240:+23.4( +2.4|H1:+2.6,H2:+0.7)
+ENERGY_COSTS       negative n= 1893 | r1: -1.2( -1.7|H1:-0.9,H2:-1.6) r6: +2.4( +1.6|H1:+1.5,H2:+0.8) r12: +2.2( +1.0|H1:+0.3,H2:+1.1) r24: +0.7( +0.2|H1:-0.6,H2:+0.9) r60: +5.9( +1.2|H1:+1.3,H2:+0.4) r120:+14.7( +2.1|H1:+2.6,H2:+0.4) r240:+34.7( +3.5|H1:+3.5,H2:+1.4)
+   -> PEAK r240: mean=+34.67bps t=+3.49 H1=+3.49 H2=+1.39 Q=[0.6, 4.66, -0.05, 2.08] hit=0.553
+ENERGY_COSTS       positive n= 1924 | r1: -0.4( -0.6|H1:-0.9,H2:+0.1) r6: -1.7( -1.1|H1:-0.9,H2:-0.7) r12: -1.5( -0.7|H1:-0.5,H2:-0.5) r24: +2.1( +0.7|H1:+0.9,H2:-0.0) r60: +5.2( +1.0|H1:+1.4,H2:+0.0) r120:+10.6( +1.5|H1:+2.3,H2:-0.3) r240:+37.0( +3.9|H1:+3.9,H2:+1.4)
+   -> PEAK r240: mean=+37.01bps t=+3.86 H1=+3.90 H2=+1.39 Q=[0.59, 5.03, 1.16, 0.84] hit=0.540
+GEOPOLITICS        negative n= 1911 | r1: -0.1( -0.1|H1:-0.7,H2:+0.5) r6: +1.9( +1.3|H1:+1.2,H2:+0.6) r12: +2.0( +1.0|H1:+1.3,H2:+0.1) r24: +5.8( +1.8|H1:+2.0,H2:+0.6) r60: +7.5( +1.5|H1:+2.3,H2:-0.1) r120:+14.2( +2.0|H1:+2.3,H2:+0.5) r240:+18.6( +1.9|H1:+2.9,H2:-0.2)
+GEOPOLITICS        positive n= 1947 | r1: -1.0( -1.5|H1:-0.2,H2:-1.9) r6: -0.0( -0.0|H1:+0.9,H2:-0.9) r12: +0.4( +0.2|H1:+0.2,H2:+0.0) r24: -1.1( -0.3|H1:+0.4,H2:-0.8) r60: +2.9( +0.6|H1:+1.3,H2:-0.4) r120:+10.9( +1.6|H1:+2.2,H2:+0.0) r240:+37.4( +3.9|H1:+3.4,H2:+2.0)
+   -> PEAK r240: mean=+37.37bps t=+3.86 H1=+3.41 H2=+1.97 Q=[-0.17, 5.24, 3.81, -0.78] hit=0.541
+INVENTORIES        negative n= 1946 | r1: -0.9( -1.3|H1:-1.0,H2:-0.9) r6: -0.2( -0.1|H1:-0.4,H2:+0.3) r12: +0.0( +0.0|H1:-0.3,H2:+0.3) r24: -1.8( -0.6|H1:-0.7,H2:-0.1) r60: +0.4( +0.1|H1:+0.3,H2:-0.2) r120: +3.5( +0.5|H1:+0.8,H2:-0.2) r240:+18.1( +1.8|H1:+2.2,H2:+0.3)
+INVENTORIES        positive n= 1888 | r1: +0.5( +0.7|H1:+0.6,H2:+0.4) r6: +0.2( +0.1|H1:-0.1,H2:+0.3) r12: +0.0( +0.0|H1:-0.2,H2:+0.2) r24: +1.7( +0.6|H1:+1.0,H2:-0.2) r60:+10.3( +2.1|H1:+1.7,H2:+1.4) r120: +8.3( +1.2|H1:+0.7,H2:+1.1) r240:+13.3( +1.4|H1:+1.3,H2:+0.6)
+MACRO              negative n= 1910 | r1: -0.6( -1.0|H1:-0.7,H2:-0.7) r6: +1.9( +1.3|H1:+2.0,H2:-0.2) r12: +1.3( +0.6|H1:+1.0,H2:-0.1) r24: +4.2( +1.4|H1:+1.8,H2:+0.1) r60: +8.2( +1.7|H1:+1.7,H2:+0.7) r120:+13.2( +1.9|H1:+1.2,H2:+1.6) r240:+31.3( +3.3|H1:+2.4,H2:+2.3)
+   -> PEAK r240: mean=+31.33bps t=+3.26 H1=+2.36 H2=+2.26 Q=[-0.17, 3.88, 1.59, 1.6] hit=0.540
+MACRO              positive n= 1842 | r1: +1.1( +1.7|H1:+0.6,H2:+1.8) r6: +4.5( +3.0|H1:+1.8,H2:+2.4) r12: +7.1( +3.3|H1:+2.6,H2:+2.0) r24:+12.9( +4.1|H1:+2.9,H2:+3.0) r60:+26.7( +5.2|H1:+4.5,H2:+2.9) r120:+37.0( +5.2|H1:+4.6,H2:+2.7) r240:+47.4( +4.7|H1:+3.3,H2:+3.4)
+   -> PEAK r84: mean=+33.50bps t=+5.56 H1=+4.40 H2=+3.44 Q=[0.81, 5.52, 2.9, 2.11] hit=0.560
+PHYSICAL_DEMAND    negative n= 1973 | r1: +0.5( +0.8|H1:+0.3,H2:+0.8) r6: +4.2( +2.9|H1:-0.0,H2:+4.1) r12: +3.4( +1.6|H1:-0.3,H2:+2.6) r24: +6.6( +2.2|H1:+0.7,H2:+2.4) r60: +9.4( +1.9|H1:+1.6,H2:+1.2) r120:+13.0( +1.9|H1:+1.7,H2:+1.0) r240:+29.8( +3.1|H1:+3.1,H2:+1.2)
+   -> PEAK r240: mean=+29.84bps t=+3.14 H1=+3.12 H2=+1.23 Q=[-0.5, 5.45, 1.23, 0.5] hit=0.540
+PHYSICAL_DEMAND    positive n= 1969 | r1: -0.2( -0.4|H1:+0.6,H2:-1.2) r6: +3.4( +2.3|H1:+1.3,H2:+2.0) r12: +3.4( +1.6|H1:+0.8,H2:+1.4) r24: +7.1( +2.4|H1:+2.1,H2:+1.3) r60:+18.0( +3.8|H1:+2.9,H2:+2.4) r120:+29.4( +4.2|H1:+4.0,H2:+2.1) r240:+36.0( +3.8|H1:+3.8,H2:+1.5)
+   -> PEAK r120: mean=+29.42bps t=+4.25 H1=+3.98 H2=+2.06 Q=[1.4, 4.43, 1.68, 1.26] hit=0.554
+PRODUCTION         negative n= 4768 | r1: -0.6( -1.4|H1:-1.1,H2:-0.9) r6: +0.0( +0.0|H1:+0.3,H2:-0.3) r12: +0.9( +0.7|H1:+0.6,H2:+0.3) r24: +3.0( +1.6|H1:+1.9,H2:+0.3) r60: +6.4( +2.0|H1:+2.5,H2:+0.4) r120:+11.0( +2.5|H1:+2.3,H2:+1.2) r240:+28.1( +4.5|H1:+4.2,H2:+2.1)
+   -> PEAK r240: mean=+28.10bps t=+4.54 H1=+4.20 H2=+2.11 Q=[-1.1, 7.3, 1.71, 1.3] hit=0.545
+PRODUCTION         positive n=10428 | r1: -0.1( -0.2|H1:-0.5,H2:+0.2) r6: +0.7( +1.1|H1:+0.8,H2:+0.7) r12: -0.3( -0.3|H1:-0.4,H2:-0.0) r24: +0.4( +0.3|H1:+0.7,H2:-0.2) r60: +4.1( +1.9|H1:+1.5,H2:+1.3) r120:+12.7( +4.2|H1:+2.8,H2:+3.1) r240:+25.0( +5.9|H1:+4.8,H2:+3.5)
+   -> PEAK r240: mean=+24.97bps t=+5.87 H1=+4.76 H2=+3.48 Q=[-1.87, 9.32, 3.45, 1.48] hit=0.537
+SUPPLY_DISRUPTION  negative n= 1928 | r1: -0.1( -0.1|H1:+0.7,H2:-0.8) r6: +0.2( +0.1|H1:-0.0,H2:+0.2) r12: -0.9( -0.4|H1:-0.1,H2:-0.4) r24: -1.9( -0.6|H1:-0.2,H2:-0.6) r60: +1.1( +0.2|H1:-0.5,H2:+0.7) r120: +6.2( +0.9|H1:+0.3,H2:+1.0) r240: +9.2( +0.9|H1:+1.7,H2:-0.4)
+SUPPLY_DISRUPTION  positive n= 1925 | r1: -0.5( -0.7|H1:+0.2,H2:-1.2) r6: +0.5( +0.4|H1:+0.2,H2:+0.3) r12: +1.7( +0.8|H1:+0.8,H2:+0.3) r24: +5.5( +1.8|H1:+1.6,H2:+0.9) r60: +9.1( +1.8|H1:+1.8,H2:+0.8) r120:+21.1( +3.0|H1:+3.1,H2:+1.1) r240:+29.4( +3.0|H1:+3.5,H2:+0.5)
+   -> PEAK r120: mean=+21.06bps t=+3.02 H1=+3.12 H2=+1.15 Q=[0.65, 3.77, 0.34, 1.26] hit=0.545
+TRADE_POLICY       negative n= 1898 | r1: +0.3( +0.4|H1:+0.6,H2:+0.0) r6: +0.6( +0.4|H1:+1.5,H2:-0.9) r12: +3.9( +1.8|H1:+0.8,H2:+1.8) r24: +5.4( +1.8|H1:+1.6,H2:+0.9) r60: +4.1( +0.8|H1:+0.2,H2:+1.0) r120:+18.8( +2.8|H1:+1.7,H2:+2.2) r240:+24.4( +2.5|H1:+1.3,H2:+2.2)
+   -> PEAK r180: mean=+23.78bps t=+2.88 H1=+1.89 H2=+2.20 Q=[-0.26, 3.15, 1.3, 1.81] hit=0.540
+TRADE_POLICY       positive n= 1922 | r1: -0.9( -1.5|H1:-1.6,H2:-0.5) r6: +0.1( +0.1|H1:+0.1,H2:+0.0) r12: -1.6( -0.8|H1:-0.6,H2:-0.4) r24: -2.0( -0.7|H1:-0.7,H2:-0.2) r60: +5.2( +1.0|H1:+1.0,H2:+0.5) r120:+10.0( +1.4|H1:+1.6,H2:+0.4) r240:+18.2( +1.8|H1:+1.7,H2:+0.9)
+
+==========================================================================================
+SECTION 2: DISSECT THE PRODUCTION ANOMALY
+==========================================================================================
+PRODUCTION total=15196 | pos=10428 (0.686) | neg=4768
+
+PRODUCTION by window:
+  after_close : total= 6424 pos_share=0.5009
+  intraday    : total= 5169 pos_share=0.7735
+  pre_open    : total= 3603 pos_share=0.8915
+
+PRODUCTION by tb_wd:
+  Fri         : total= 2929 pos_share=0.6774
+  Mon         : total= 3090 pos_share=0.6961
+  Thu         : total= 3091 pos_share=0.6800
+  Tue         : total= 3061 pos_share=0.6831
+  Wed         : total= 3025 pos_share=0.6942
+
+PRODUCTION by tb_hour:
+  8           : total=10027 pos_share=0.6413
+  9           : total=  602 pos_share=0.7774
+  10          : total=  598 pos_share=0.7742
+  11          : total=  459 pos_share=0.7821
+  12          : total=  447 pos_share=0.7562
+  13          : total=  305 pos_share=0.7934
+  14          : total=  745 pos_share=0.7866
+  15          : total=  554 pos_share=0.7671
+  16          : total=  476 pos_share=0.7416
+  17          : total=  397 pos_share=0.7834
+  18          : total=  331 pos_share=0.7583
+  19          : total=  255 pos_share=0.7922
+
+PRODUCTION by pre_r12 / pre_r60 decile (does trailing return drive PRODUCTION sentiment/frequency?):
+  pre_r12 quintile 0: n=3039, mean_pre_r12=-125.1bps, pos_share=0.6884, mean_strength=0.4987
+  pre_r12 quintile 1: n=3039, mean_pre_r12= -40.1bps, pos_share=0.6956, mean_strength=0.5007
+  pre_r12 quintile 2: n=3038, mean_pre_r12=  +2.9bps, pos_share=0.6840, mean_strength=0.5025
+  pre_r12 quintile 3: n=3039, mean_pre_r12= +46.0bps, pos_share=0.6802, mean_strength=0.4970
+  pre_r12 quintile 4: n=3039, mean_pre_r12=+128.2bps, pos_share=0.6828, mean_strength=0.4913
+
+PRODUCTION pos_share by year:
+          total  pos_share  mean_str
+pub_year                            
+2004         69   0.695652  0.517725
+2005        694   0.691643  0.507110
+2006        711   0.701828  0.494740
+2007        676   0.683432  0.498148
+2008        670   0.707463  0.488309
+2009        699   0.708155  0.493595
+2010        714   0.701681  0.502231
+2011        671   0.697466  0.505593
+2012        669   0.675635  0.494797
+2013        694   0.641210  0.494952
+2014        695   0.677698  0.518223
+2015        715   0.690909  0.500291
+2016        668   0.696108  0.497594
+2017        684   0.704678  0.496639
+2018        707   0.678925  0.494501
+2019        707   0.705799  0.500999
+2020        701   0.680456  0.506495
+2021        684   0.665205  0.492640
+2022        704   0.673295  0.479861
+2023        694   0.685879  0.492042
+2024        688   0.674419  0.508330
+2025        664   0.688253  0.489175
+2026        618   0.663430  0.497531
+
+Bar-level PRODUCTION distribution:
+prod_tot
+0.0    58727
+1.0     6640
+2.0     2294
+3.0     1028
+4.0      191
+5.0       24
+
+PRODUCTION x sentiment x tb_wd (all cells with |t|>=2.5 across r1..r120):
+  PROD negative Mon  r12   n= 939 mean= +7.86bps t=+2.79 H1=+1.80 H2=+2.13 Q=[2.39, 0.1, 0.21, 2.48]
+  PROD negative Mon  r24   n= 939 mean=+16.63bps t=+4.12 H1=+2.94 H2=+2.88 Q=[2.2, 1.96, 2.23, 1.92]
+  PROD negative Mon  r60   n= 938 mean=+21.11bps t=+3.14 H1=+2.25 H2=+2.19 Q=[0.35, 2.82, 0.29, 2.66]
+  PROD positive Mon  r120  n=2148 mean=+20.63bps t=+3.19 H1=+2.06 H2=+2.46 Q=[0.13, 2.99, 2.54, 1.13]
+
+PRODUCTION x sentiment x tb_hour (all cells with |t|>=2.8 across r1, r3, r6, r12, r24):
+
+==========================================================================================
+SECTION 3: NEWS DISTRIBUTIONS, STRENGTH & EXHAUSTIVE INTERACTION SCAN
+==========================================================================================
+
+--- 3A. Strength, window, weekday distributions by (category, sentiment) ---
+  ANALYST_RESEARCH   negative n= 1955 str_mean=0.491 str_std=0.212 min=0.013 max=0.987 win={pre:0.19, intr:0.59, aft:0.21}
+  ANALYST_RESEARCH   positive n= 1908 str_mean=0.502 str_std=0.213 min=0.019 max=0.977 win={pre:0.20, intr:0.60, aft:0.20}
+  ENERGY_COSTS       negative n= 1893 str_mean=0.492 str_std=0.215 min=0.026 max=0.982 win={pre:0.21, intr:0.58, aft:0.21}
+  ENERGY_COSTS       positive n= 1924 str_mean=0.497 str_std=0.213 min=0.004 max=0.975 win={pre:0.19, intr:0.62, aft:0.19}
+  GEOPOLITICS        negative n= 1911 str_mean=0.505 str_std=0.216 min=0.014 max=0.969 win={pre:0.19, intr:0.60, aft:0.21}
+  GEOPOLITICS        positive n= 1947 str_mean=0.497 str_std=0.216 min=0.014 max=0.981 win={pre:0.20, intr:0.60, aft:0.20}
+  INVENTORIES        negative n= 1946 str_mean=0.502 str_std=0.215 min=0.021 max=0.976 win={pre:0.21, intr:0.61, aft:0.18}
+  INVENTORIES        positive n= 1888 str_mean=0.506 str_std=0.218 min=0.026 max=0.996 win={pre:0.20, intr:0.60, aft:0.20}
+  MACRO              negative n= 1910 str_mean=0.502 str_std=0.216 min=0.009 max=0.991 win={pre:0.20, intr:0.58, aft:0.22}
+  MACRO              positive n= 1842 str_mean=0.501 str_std=0.219 min=0.011 max=0.982 win={pre:0.19, intr:0.59, aft:0.22}
+  PHYSICAL_DEMAND    negative n= 1973 str_mean=0.499 str_std=0.216 min=0.005 max=0.985 win={pre:0.19, intr:0.60, aft:0.20}
+  PHYSICAL_DEMAND    positive n= 1969 str_mean=0.501 str_std=0.214 min=0.024 max=0.983 win={pre:0.22, intr:0.57, aft:0.21}
+  PRODUCTION         negative n= 4768 str_mean=0.500 str_std=0.214 min=0.011 max=0.993 win={pre:0.08, intr:0.25, aft:0.67}
+  PRODUCTION         positive n=10428 str_mean=0.497 str_std=0.214 min=0.007 max=0.989 win={pre:0.31, intr:0.38, aft:0.31}
+  SUPPLY_DISRUPTION  negative n= 1928 str_mean=0.503 str_std=0.213 min=0.025 max=0.981 win={pre:0.20, intr:0.60, aft:0.20}
+  SUPPLY_DISRUPTION  positive n= 1925 str_mean=0.494 str_std=0.216 min=0.008 max=0.990 win={pre:0.19, intr:0.59, aft:0.21}
+  TRADE_POLICY       negative n= 1898 str_mean=0.503 str_std=0.213 min=0.012 max=0.985 win={pre:0.20, intr:0.59, aft:0.21}
+  TRADE_POLICY       positive n= 1922 str_mean=0.501 str_std=0.214 min=0.022 max=0.989 win={pre:0.22, intr:0.59, aft:0.19}
+
+--- 3B. Strength correlation and high-vs-low strength split ---
+  MACRO              positive r60 : corr(str,ret)=+0.0151 (t=+0.65) | str>=0.7: n= 393 mean= +33.9bps t=+3.11 (H1=+1.47,H2=+2.99)
+
+--- Scan: category x sentiment x window (|t|>=3.0, same sign H1/H2, min(|tH1|,|tH2|)>=1.2) ---
+  ('MACRO', 'positive', 'intraday')             r60   n=1086 mean=+29.15bps t= +4.18 | H1=+3.72 H2=+2.25 Q=[1.44, 3.87, 1.62, 1.59] hit=0.544
+  ('PHYSICAL_DEMAND', 'positive', 'intraday')   r60   n=1129 mean=+20.77bps t= +3.32 | H1=+2.33 H2=+2.36 Q=[0.75, 2.57, 2.37, 1.03] hit=0.544
+  ('MACRO', 'positive', 'intraday')             r24   n=1087 mean=+13.43bps t= +3.23 | H1=+1.89 H2=+2.69 Q=[-0.16, 2.72, 1.49, 2.26] hit=0.542
+  ('PHYSICAL_DEMAND', 'positive', 'intraday')   r_eod n=1130 mean= +6.62bps t= +3.20 | H1=+1.99 H2=+2.56 Q=[2.19, 0.61, 1.88, 1.74] hit=0.528
+  ('MACRO', 'positive', 'after_close')          r60   n= 399 mean=+30.44bps t= +3.19 | H1=+2.77 H2=+1.69 Q=[1.55, 2.41, 0.92, 1.44] hit=0.564
+  ('GEOPOLITICS', 'negative', 'pre_open')       r12   n= 363 mean=+13.80bps t= +3.04 | H1=+2.18 H2=+2.12 Q=[2.01, 1.05, 1.41, 1.58] hit=0.576
+  ('GEOPOLITICS', 'negative', 'pre_open')       r_eod n= 363 mean=+13.80bps t= +3.04 | H1=+2.18 H2=+2.12 Q=[2.01, 1.05, 1.41, 1.58] hit=0.576
+
+--- Scan: category x sentiment x tb_wd (|t|>=3.2, same sign H1/H2, min(|tH1|,|tH2|)>=1.3) ---
+  ('PRODUCTION', 'negative', 'Mon')             r24   n= 939 mean=+16.63bps t= +4.12 | H1=+2.94 H2=+2.88 Q=[2.2, 1.96, 2.23, 1.92] hit=0.562
+  ('MACRO', 'positive', 'Thu')                  r6    n= 379 mean=+13.22bps t= +4.02 | H1=+1.68 H2=+4.08 Q=[1.4, 0.92, 2.18, 3.48] hit=0.607
+
+--- Scan: category x sentiment x tb_hour (|t|>=3.2, same sign H1/H2, min(|tH1|,|tH2|)>=1.3) ---
+
+--- Scan: category x sentiment x tb_month (|t|>=3.4, same sign H1/H2, min(|tH1|,|tH2|)>=1.3) ---
+  ('PRODUCTION', 'positive', 12)                r60   n= 868 mean=+42.66bps t= +6.77 | H1=+8.66 H2=+1.34 Q=[7.21, 5.12, 5.14, -3.19] hit=0.601
+  ('MACRO', 'positive', 12)                     r24   n= 153 mean=+45.95bps t= +4.95 | H1=+5.03 H2=+1.95 Q=[2.98, 4.17, 2.16, 0.58] hit=0.667
+  ('PRODUCTION', 'positive', 12)                r24   n= 868 mean=+18.17bps t= +4.67 | H1=+5.28 H2=+1.47 Q=[4.57, 2.94, 2.71, -0.5] hit=0.562
+  ('PHYSICAL_DEMAND', 'positive', 12)           r12   n= 176 mean=+30.38bps t= +4.67 | H1=+3.19 H2=+3.40 Q=[2.96, 1.43, 2.48, 2.31] hit=0.602
+  ('PHYSICAL_DEMAND', 'positive', 12)           r24   n= 175 mean=+39.44bps t= +4.28 | H1=+2.89 H2=+3.14 Q=[1.12, 2.97, 3.34, 1.27] hit=0.629
+  ('PHYSICAL_DEMAND', 'positive', 12)           r60   n= 175 mean=+55.27bps t= +3.92 | H1=+3.98 H2=+1.72 Q=[2.73, 2.92, 3.25, -0.28] hit=0.646
+  ('ENERGY_COSTS', 'negative', 9)               r12   n= 173 mean=+26.01bps t= +3.56 | H1=+2.15 H2=+2.83 Q=[1.79, 1.29, 1.49, 2.43] hit=0.572
+  ('ENERGY_COSTS', 'positive', 11)              r24   n= 158 mean=-41.36bps t= -3.54 | H1=-3.09 H2=-1.85 Q=[-1.07, -3.4, -1.43, -1.17] hit=0.437
+  ('ANALYST_RESEARCH', 'negative', 12)          r60   n= 171 mean=+49.14bps t= +3.50 | H1=+3.49 H2=+1.41 Q=[3.17, 1.88, 3.7, -1.99] hit=0.585
+
+--- Scan: category x sentiment x str>=0.65 x window (|t|>=3.3, same sign H1/H2, min(|tH1|,|tH2|)>=1.3) ---
+  ('ENERGY_COSTS', 'negative', False, 'pre_open') r6    n= 289 mean=+13.86bps t= +3.75 | H1=+3.43 H2=+2.01 Q=[1.51, 3.23, 1.86, 1.03] hit=0.571
+  ('MACRO', 'negative', True, 'pre_open')       r6    n= 112 mean=+22.19bps t= +3.32 | H1=+2.52 H2=+2.15 Q=[3.43, 0.33, 2.48, 0.74] hit=0.652
+
+--- Scan: category x sentiment x str>=0.65 x tb_wd (|t|>=3.5, same sign H1/H2, min(|tH1|,|tH2|)>=1.4) ---
+
+==========================================================================================
+SECTION 4: SIMULTANEOUS HEADLINES & ROLLING NEWS FACTORS
+==========================================================================================
+Headlines per tradable_from_bar distribution:
+0     43863
+1     16183
+2      3885
+3      1651
+4      1315
+5       971
+6       588
+7       281
+8       103
+9        47
+10       15
+11        2
+
+--- Rolling news factor correlations with forward returns (|t_all|>=4.0 & same sign H1/H2) ---
+  ANALYST_RESEARCH   neg_cnt    roll=240 -> fwd=60: corr=+0.0762 (H1=+0.1150, H2=+0.0349) naive_t=+20.1
+  MACRO              pos_cnt    roll= 60 -> fwd=60: corr=+0.0761 (H1=+0.0983, H2=+0.0537) naive_t=+20.0
+  MACRO              str_signed roll= 60 -> fwd=60: corr=+0.0690 (H1=+0.1030, H2=+0.0357) naive_t=+18.2
+  MACRO              pos_cnt    roll= 60 -> fwd=24: corr=+0.0684 (H1=+0.0831, H2=+0.0536) naive_t=+18.0
+  MACRO              pos_cnt    roll= 24 -> fwd=60: corr=+0.0661 (H1=+0.0800, H2=+0.0519) naive_t=+17.4
+  ANALYST_RESEARCH   signed_cnt roll=120 -> fwd=60: corr=-0.0639 (H1=-0.0502, H2=-0.0766) naive_t=-16.8
+  MACRO              signed_cnt roll= 60 -> fwd=60: corr=+0.0610 (H1=+0.0940, H2=+0.0281) naive_t=+16.0
+  MACRO              str_signed roll= 60 -> fwd=24: corr=+0.0553 (H1=+0.0730, H2=+0.0378) naive_t=+14.5
+  ANALYST_RESEARCH   signed_cnt roll=240 -> fwd=60: corr=-0.0551 (H1=-0.0729, H2=-0.0361) naive_t=-14.5
+  MACRO              str_signed roll= 24 -> fwd=60: corr=+0.0537 (H1=+0.0705, H2=+0.0367) naive_t=+14.1
+  ANALYST_RESEARCH   str_signed roll=120 -> fwd=60: corr=-0.0495 (H1=-0.0285, H2=-0.0689) naive_t=-13.0
+  MACRO              pos_cnt    roll= 60 -> fwd=12: corr=+0.0494 (H1=+0.0581, H2=+0.0404) naive_t=+13.0
+  MACRO              signed_cnt roll= 60 -> fwd=24: corr=+0.0493 (H1=+0.0657, H2=+0.0327) naive_t=+12.9
+  ANALYST_RESEARCH   neg_cnt    roll=240 -> fwd=24: corr=+0.0481 (H1=+0.0764, H2=+0.0175) naive_t=+12.6
+  MACRO              signed_cnt roll= 24 -> fwd=60: corr=+0.0480 (H1=+0.0634, H2=+0.0323) naive_t=+12.6
+  GEOPOLITICS        signed_cnt roll=240 -> fwd=60: corr=+0.0475 (H1=+0.0351, H2=+0.0594) naive_t=+12.5
+  MACRO              pos_cnt    roll=120 -> fwd=24: corr=+0.0474 (H1=+0.0695, H2=+0.0253) naive_t=+12.5
+  ANALYST_RESEARCH   pos_cnt    roll=120 -> fwd=60: corr=-0.0469 (H1=-0.0196, H2=-0.0718) naive_t=-12.3
+  MACRO              pos_cnt    roll= 12 -> fwd=60: corr=+0.0465 (H1=+0.0549, H2=+0.0379) naive_t=+12.2
+  INVENTORIES        pos_cnt    roll=240 -> fwd=60: corr=-0.0446 (H1=-0.0576, H2=-0.0310) naive_t=-11.7
+  GEOPOLITICS        pos_cnt    roll=240 -> fwd=60: corr=+0.0446 (H1=+0.0483, H2=+0.0413) naive_t=+11.7
+  MACRO              pos_cnt    roll= 24 -> fwd=24: corr=+0.0444 (H1=+0.0515, H2=+0.0370) naive_t=+11.7
+  ANALYST_RESEARCH   str_signed roll=240 -> fwd=60: corr=-0.0429 (H1=-0.0430, H2=-0.0424) naive_t=-11.3
+  MACRO              pos_cnt    roll=120 -> fwd=60: corr=+0.0421 (H1=+0.0664, H2=+0.0177) naive_t=+11.1
+  ANALYST_RESEARCH   neg_cnt    roll=120 -> fwd=60: corr=+0.0412 (H1=+0.0485, H2=+0.0343) naive_t=+10.8
+  INVENTORIES        neg_cnt    roll=120 -> fwd=60: corr=-0.0411 (H1=-0.0344, H2=-0.0473) naive_t=-10.8
+  MACRO              str_signed roll= 60 -> fwd=12: corr=+0.0381 (H1=+0.0487, H2=+0.0274) naive_t=+10.0
+  MACRO              pos_cnt    roll=120 -> fwd=12: corr=+0.0374 (H1=+0.0527, H2=+0.0217) naive_t=+9.8
+  MACRO              pos_cnt    roll= 24 -> fwd=12: corr=+0.0363 (H1=+0.0441, H2=+0.0282) naive_t=+9.5
+  MACRO              str_signed roll= 12 -> fwd=60: corr=+0.0362 (H1=+0.0466, H2=+0.0257) naive_t=+9.5
+  MACRO              pos_cnt    roll= 60 -> fwd= 6: corr=+0.0362 (H1=+0.0429, H2=+0.0292) naive_t=+9.5
+  MACRO              pos_cnt    roll= 12 -> fwd=24: corr=+0.0355 (H1=+0.0432, H2=+0.0274) naive_t=+9.3
+  PHYSICAL_DEMAND    pos_cnt    roll= 60 -> fwd=60: corr=+0.0353 (H1=+0.0482, H2=+0.0239) naive_t=+9.3
+  ANALYST_RESEARCH   signed_cnt roll=240 -> fwd=24: corr=-0.0349 (H1=-0.0450, H2=-0.0240) naive_t=-9.2
+  ENERGY_COSTS       str_signed roll= 60 -> fwd=60: corr=-0.0347 (H1=-0.0255, H2=-0.0464) naive_t=-9.1
+
+==========================================================================================
+SECTION 5: PRICE, OHLC, VOLUME, SPREAD, AUTOCORR & CALENDAR DYNAMICS
+==========================================================================================
+
+--- 5A. Hourly return autocorrelation lag k=1..14 by target hour (08..19) ---
+  Hour 12: L3(+0.034,t=+2.6,H1=+0.032,H2=+0.037)
+  Hour 18: L13(+0.033,t=+2.5,H1=+0.027,H2=+0.039)
+
+--- 5B. Daily momentum / mean-reversion (lookback L days -> forward F days) ---
+
+--- 5C. Volume, spread, range, CIR, realized vol predictors ---
+  Feat range_pct       -> next  1 bars (non-ovl n=68903): corr=-0.0102 t=-2.67 (H1=-0.0087, H2=-0.0117)
+  Feat range_pct       -> next  6 bars (non-ovl n=11483): corr=-0.0247 t=-2.65 (H1=-0.0230, H2=-0.0265)
+
+--- 5D. Yearly price & return summary ---
+      days   start     end   vol_ann    ret_pct
+year                                           
+2004    25  2500.0  2628.0  0.078386   5.120000
+2005   260  2628.0  2291.5  0.178631 -12.804414
+2006   260  2291.5  2502.0  0.178919   9.186123
+2007   261  2502.0  2854.0  0.140641  14.068745
+2008   262  2854.0  2796.0  0.136877  -2.032235
+2009   261  2796.0  2296.0  0.139935 -17.882690
+2010   261  2296.0  2180.0  0.169493  -5.052265
+2011   260  2180.0  2679.0  0.146770  22.889908
+2012   261  2679.0  3229.0  0.135263  20.530049
+2013   261  3229.0  2902.0  0.146409 -10.126974
+2014   261  2902.0  3657.0  0.138706  26.016540
+2015   261  3657.0  3676.0  0.136923   0.519552
+2016   261  3676.0  2761.0  0.151340 -24.891186
+2017   260  2761.0  3038.5  0.129965  10.050706
+2018   261  3038.5  4026.0  0.123110  32.499589
+2019   261  4026.0  4323.5  0.141465   7.389468
+2020   262  4323.5  3963.0  0.147272  -8.338152
+2021   261  3963.0  4148.5  0.138888   4.680797
+2022   260  4148.5  3580.5  0.147029 -13.691696
+2023   260  3580.5  3629.5  0.143747   1.368524
+2024   262  3629.5  3437.0  0.172947  -5.303761
+2025   261  3437.0  3515.0  0.156290   2.269421
+2026   239  3515.0  4313.0  0.163737  22.702703
+
+--- 5E. Weekday x Hour (all 60 cells with |t|>=2.0) ---
+  Thu 09:00 n=1148 mean=+2.01bps t=+2.65 (H1=+1.31, H2=+2.41) Q=[0.84, 1.01, 1.88, 1.53]
+  Mon 12:00 n=1149 mean=+1.31bps t=+2.30 (H1=-0.19, H2=+3.53) Q=[0.01, -0.27, 2.82, 2.2]
+  Mon 15:00 n=1149 mean=+1.74bps t=+2.19 (H1=+1.15, H2=+1.93) Q=[0.2, 1.42, 0.92, 1.77]
+  Wed 18:00 n=1148 mean=-1.50bps t=-2.03 (H1=-0.85, H2=-2.04) Q=[0.07, -1.24, -0.13, -2.9]
+
+--- 5F. Month x Weekday & Turn of Month (|t|>=2.5) ---
+  Month 05 Thu: n= 97 mean=+21.16bps t=+2.73 (H1=+1.36, H2=+2.49)
+  td_from_start= 6: n=264 mean=+13.46bps t=+2.44 (H1=+2.99, H2=+0.50)
+
+==========================================================================================
+SECTION 6: NEWS x PRICE INTERACTIONS & H1 -> H2 ML CHECK
+==========================================================================================
+
+--- 6A. News x trailing return sign (pre_r12 > 0 vs < 0) ---
+  MACRO              positive after_up12 r60  n= 933 mean=+24.18bps t=+3.58 (H1=+3.28, H2=+1.74)
+  MACRO              positive after_dn12 r60  n= 907 mean=+29.16bps t=+3.80 (H1=+3.11, H2=+2.29)
+
+--- 6B. Bar-level Multivariate Ridge & HGBR (fit on H1, OOS eval on H2) ---
+  Fwd  1 bars | Ridge OOS IC=+0.0079 (non-ovl IC=+0.0079, t=+1.48) | HGBR OOS IC=+0.0148 (non-ovl IC=+0.0148, t=+2.75)
+     Top Ridge coefs (bps/sd): past_ret_sum_3:+0.72, past_ret_sum_2:-0.57, news_MACRO_str_now:-0.42, news_ANALYST_RESEARCH_str_now:+0.41, news_INVENTORIES_p120:-0.39, prev_cir:-0.38, news_SUPPLY_DISRUPTION_str_now:-0.37, news_PRODUCTION_p12:-0.33, prev_spread:-0.32, news_TRADE_POLICY_n60:-0.32
+  Fwd  6 bars | Ridge OOS IC=+0.0137 (non-ovl IC=+0.0074, t=+0.56) | HGBR OOS IC=+0.0629 (non-ovl IC=+0.0684, t=+5.18)
+     Top Ridge coefs (bps/sd): news_INVENTORIES_p120:-2.24, news_ANALYST_RESEARCH_p12:-1.82, news_PRODUCTION_n120:-1.80, news_INVENTORIES_p60:+1.75, news_TRADE_POLICY_n60:-1.48, news_ANALYST_RESEARCH_s60:+1.44, news_PRODUCTION_n60:+1.37, news_ENERGY_COSTS_n12:-1.36, past_ret_sum_6:+1.35, news_PRODUCTION_p12:-1.35
+  Fwd 12 bars | Ridge OOS IC=+0.0083 (non-ovl IC=-0.0088, t=-0.47) | HGBR OOS IC=+0.0328 (non-ovl IC=+0.0331, t=+1.77)
+     Top Ridge coefs (bps/sd): news_INVENTORIES_p120:-4.02, news_PRODUCTION_n120:-3.52, news_ENERGY_COSTS_n24:-2.77, news_ANALYST_RESEARCH_s60:+2.73, news_INVENTORIES_p60:+2.67, news_PRODUCTION_n60:+2.53, news_SUPPLY_DISRUPTION_n12:+2.43, news_INVENTORIES_n12:-2.34, past_ret_sum_60:+2.33, past_ret_sum_12:-2.28
+  Fwd 24 bars | Ridge OOS IC=+0.0109 (non-ovl IC=-0.0055, t=-0.21) | HGBR OOS IC=+0.0287 (non-ovl IC=+0.0246, t=+0.93)
+     Top Ridge coefs (bps/sd): news_INVENTORIES_p120:-6.37, news_PRODUCTION_n120:-5.94, news_MACRO_p60:+5.37, news_ANALYST_RESEARCH_p60:+5.02, news_PRODUCTION_s60:-5.00, past_ret_sum_60:+4.66, news_ANALYST_RESEARCH_s60:+4.54, news_GEOPOLITICS_p60:+4.22, news_TRADE_POLICY_p24:-4.06, news_PHYSICAL_DEMAND_n24:+3.90
+  Fwd 60 bars | Ridge OOS IC=+0.0158 (non-ovl IC=+0.0371, t=+0.89) | HGBR OOS IC=+0.0294 (non-ovl IC=+0.0805, t=+1.93)
+     Top Ridge coefs (bps/sd): news_ENERGY_COSTS_n120:+11.79, news_ANALYST_RESEARCH_s120:-11.49, news_MACRO_p60:+11.09, news_INVENTORIES_p120:-10.32, news_PRODUCTION_n120:-10.30, news_ANALYST_RESEARCH_s60:+9.71, news_ANALYST_RESEARCH_p60:+9.37, news_MACRO_s60:+8.25, news_ANALYST_RESEARCH_p120:-8.18, news_ANALYST_RESEARCH_n120:+7.36
