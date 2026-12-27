@@ -1,0 +1,9 @@
+Aluminium Trading Bot
+Copyright (c) 2026 cosmintianu
+
+The license in LICENSE does not cover the following material,
+which keeps its own terms.
+
+muniquant_client.py, qualifier_bot_template.py, AI_BOT_GUIDE.md, news.csv,
+prices_daily.csv, prices_hourly.csv
+Supplied by the muniQuant organisers.
